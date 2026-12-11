@@ -5,3 +5,5 @@ const excuse: string =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", excuse + "\n", "utf8");
+
+// A private green check is only a rumor until someone else can repeat it.
